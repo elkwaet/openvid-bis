@@ -14,6 +14,12 @@
   [Live Demo](https://openvid.dev) • [Features](#-features) • [Installation](#-quick-start) • [Discord Community](https://discord.gg/kM5FtydGQ)
 </div>
 
+> [!NOTE]
+> This repository is a customized fork of **openvid**.
+> - **Maintained improvements** (such as fast startup with direct editor redirection to avoid heavy loading) are hosted and can be retrieved on this fork: [elkwaet/openvid-bis](https://github.com/elkwaet/openvid-bis).
+> - **Credits**: All credits for the original application go to [Cristian Olivera (CristianOlivera1)](https://github.com/CristianOlivera1/openvid) and the original contributors. This project remains fully open-source, free, and open.
+
+
 > **The following demo was fully recorded and edited using openvid.**
 
 <div align="center">
